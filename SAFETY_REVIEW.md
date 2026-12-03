@@ -1,9 +1,9 @@
 # Pre-publication safety review — source documents
 
-**Scope:** all 141 source PDFs this project has provenance for (91 Washington + 18 Oregon, reviewed
+**Scope:** all 143 source PDFs this project has provenance for (91 Washington + 18 Oregon, reviewed
 2026-07-12 for this project's earlier two-state release, + 14 Colorado + 6 Texas + 9 California,
 reviewed 2026-09-07 for this 5-state release, + 2 more Washington and 1 more Colorado, reviewed
-2026-09-13 — see "2026-09-13 addition" below) — **all 141 are bundled** as PDF files in
+2026-09-13 — see "2026-09-13 addition" below) — **all 143 are bundled** as PDF files in
 `data/raw/`. Colorado's JBC budget memos were held back from the initial bundle pending a
 separate confirmation request, unrelated to this safety review (see `data/raw/co/README.md`) —
 they passed this same PII/sealing review before that withholding decision was made, and were added
@@ -151,8 +151,13 @@ author), no individual-level PII. All 3 cleared on the same basis as the rest of
 
 ## Combined verdict
 
-All 141 reviewed source documents (93 WA + 18 OR + 15 CO + 6 TX + 9 CA) are cleared on PII/sealing
+All 143 reviewed source documents (95 WA + 18 OR + 15 CO + 6 TX + 9 CA) are cleared on PII/sealing
 grounds, and all 141 are actually bundled in `data/raw/` as of this version — Colorado's JBC
 memos were held back from the initial bundle for the separate, unrelated reason described above
 (not a PII concern) and added once JBC staff confirmed no objection (2026-09-10); the two items
 above are disclosed rather than silently carried forward regardless of bundling status.
+
+
+## Washington (2 additional files) — reviewed 2026-12-02
+
+`Trueblood-Report-2026-09.pdf` and `Trueblood-Report-2026-10.pdf`, added for v1.0.5, are DSHS's own aggregate *Trueblood* court-monitor reports — the same document type and rights basis (fair use for the agency's public reports) as the 91 Washington reports reviewed 2026-07-12. Assistive automated sweep: SSN-pattern = 0 and date-of-birth mentions = 0 in both full texts; neither carries a sealed/confidential/under-seal marker. **Verdict: SAFE** — same document type as the 91 Washington reports reviewed 2026-07-12 (identical case caption and aggregate court-monitor format), confirmed by the same seal/PII keyword sweep (0 hits across both files) and approved for release by the author on 2026-12-02.

@@ -1,6 +1,6 @@
 # Washington — source documents
 
-**93 files.** Monthly compliance reports filed by the court monitor in *Trueblood v. DSHS*, No.
+**95 files.** Monthly compliance reports filed by the court monitor in *Trueblood v. DSHS*, No.
 2:14-cv-01178 (W.D. Wash.) — a federal consent decree requiring admission for competency
 restoration within 7 days. Published by the Washington State Department of Social and Health
 Services (DSHS).

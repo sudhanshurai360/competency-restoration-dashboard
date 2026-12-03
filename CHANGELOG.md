@@ -1,5 +1,15 @@
 # Changelog
 
+## v1.0.5 — Washington extractor re-synced to the hardened engine; 2 new reports ingested (LOCAL, 2026-12-02)
+
+**Status:** LOCAL — staged, not yet published. The Zenodo version DOI will be recorded here once minted.
+
+`src/wa_trueblood.py` was re-synced to the analysis pipeline's hardened table-finding engine (the version behind the academic-paper analysis), replacing the earlier pdfplumber-based table detection. The regenerated Washington panel reproduces exactly (`src/verify.py` PASSED, 0 failures) and now matches the paper analysis panel on every shared key.
+
+- **Two new source reports ingested:** `Trueblood-Report-2026-09.pdf` and `Trueblood-Report-2026-10.pdf` (added to `data/raw/wa/`, URLs confirmed live, SHA-256 in `SOURCES.csv`; PII/sealing review in `SAFETY_REVIEW.md`).
+- **Data changes are confined to the pre-2023 early period; the recent/headline series is unchanged.** 14 early-2018 facility completions the old detector missed are now read; 25 placeholder zeros (24 OCRP + 1 WSH) are now correctly blank, since OCRP outpatient completions are not broken out in that monthly table; source-page/table attribution is realigned to the hardened engine on ~169 rows. No value in the 2023-2026 range changed.
+- No change to `config.py` / `verify.py` / `_util.py`, or to the Oregon / California / Colorado / Texas datasets.
+
 ## v1.0.4 — New Washington and Colorado reports ingested (PUBLISHED, 2026-09-13)
 
 **Status:** PUBLISHED. Concept DOI `10.5281/zenodo.22652057` (unchanged); version DOI
