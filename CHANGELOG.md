@@ -2,7 +2,7 @@
 
 ## v1.0.5 — Washington extractor re-synced to the hardened engine; 2 new reports ingested (LOCAL, 2026-12-02)
 
-**Status:** LOCAL — staged, not yet published. The Zenodo version DOI will be recorded here once minted.
+**Status:** PUBLISHED. Concept DOI `10.5281/zenodo.22652057` (unchanged); version DOI `10.5281/zenodo.24769974`, confirmed minted via Zenodo's GitHub integration (record labeled `version: 1.0.5`).
 
 `src/wa_trueblood.py` was re-synced to the analysis pipeline's hardened table-finding engine (the version behind the academic-paper analysis), replacing the earlier pdfplumber-based table detection. The regenerated Washington panel reproduces exactly (`src/verify.py` PASSED, 0 failures) and now matches the paper analysis panel on every shared key.
 

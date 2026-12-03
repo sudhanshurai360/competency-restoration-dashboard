@@ -4,8 +4,8 @@
 
 **Cite this dataset** (concept DOI, always the latest version):
 [10.5281/zenodo.22652057](https://doi.org/10.5281/zenodo.22652057). Each release also carries its
-own immutable version DOI, so an exact version can be pinned — current (v1.0.0):
-[10.5281/zenodo.22652058](https://doi.org/10.5281/zenodo.22652058). Use the version DOI when citing
+own immutable version DOI, so an exact version can be pinned — current (v1.0.5):
+[10.5281/zenodo.24769974](https://doi.org/10.5281/zenodo.24769974). Use the version DOI when citing
 for reproducibility. Full citation in `CITATION.cff`; per-version changes in `CHANGELOG.md`.
 
 > **This repository is a DATA AND METHODS resource.** It provides a harmonized, source-linked
